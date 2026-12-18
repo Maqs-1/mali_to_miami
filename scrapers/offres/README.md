@@ -18,9 +18,9 @@ Puis, dans le dashboard de matching, chargez `scrapers/offres/data/offres.csv` c
 
 ## Ce que contient le CSV
 
-Séparateur `;`, UTF-8 (s'ouvre dans Excel). Les 12 premières colonnes sont celles du format décrit dans `matching/README.md` :
+Séparateur `,`, UTF-8 avec BOM (dans Excel : Données > À partir d'un fichier texte/CSV). Les 12 premières colonnes sont celles du format décrit dans `matching/README.md` :
 
-`id ; titre ; description ; domaine ; budget_min ; budget_max ; devise ; type_prix ; heures_estimees ; plateforme ; date ; url`
+`id, titre, description, domaine, budget_min, budget_max, devise, type_prix, heures_estimees, plateforme, date, url`
 
 Puis des colonnes d'information : `categorie` (famille Freelancer, ex. « Websites, IT & Software »), `competences`, `nb_propositions` (concurrence sur l'offre), `devise_origine`, `budget_min_origine`, `budget_max_origine`, `recherche`, `collecte_le`.
 

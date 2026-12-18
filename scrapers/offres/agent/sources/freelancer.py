@@ -108,7 +108,7 @@ class FreelancerSource(Source):
             description=" ".join((p.get("description") or p.get("preview_description") or "").split()),
             plateforme=self.name,
             url=SITE + seo if seo else "",
-            domaine=metier(competences),
+            domaine=metier(competences, p.get("title") or ""),
             categorie=categorie,
             competences=competences,
             budget_min=min_usd, budget_max=max_usd, devise=devise,
