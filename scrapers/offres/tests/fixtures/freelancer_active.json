@@ -1,0 +1,19 @@
+{"status": "success", "result": {"total_count": 3, "projects": [
+ {"id": 40123456, "title": "Logo for a coffee brand", "preview_description": "Need a minimalist logo",
+  "description": "Need a   minimalist vector logo\nfor my coffee shop.", "type": "fixed",
+  "currency": {"code": "USD", "exchange_rate": 1}, "budget": {"minimum": 30, "maximum": 250},
+  "time_submitted": 1797595200, "seo_url": "logo-design/logo-for-coffee-brand",
+  "bid_stats": {"bid_count": 12},
+  "jobs": [{"id": 32, "name": "Logo Design", "category": {"id": 3, "name": "Design, Media & Architecture"}},
+           {"id": 20, "name": "Graphic Design", "category": {"id": 3, "name": "Design, Media & Architecture"}}]},
+ {"id": 40123457, "title": "Edit YouTube videos weekly", "description": "Cut and color grade.", "type": "hourly",
+  "currency": {"code": "EUR", "exchange_rate": 1.1}, "budget": {"minimum": 10, "maximum": 20},
+  "hourly_project_info": {"commitment": {"hours": 15, "interval": "week"}},
+  "time_submitted": 1797595200, "seo_url": "video-editing/edit-youtube-videos",
+  "jobs": [{"id": 1, "name": "Video Editing", "category": {"name": "Design, Media & Architecture"}}]},
+ {"id": 40123458, "title": "Build an AI chatbot", "description": "RAG chatbot for support.", "type": "fixed",
+  "currency": {"code": "USD"}, "budget": {"minimum": 750},
+  "time_submitted": 1797595200, "seo_url": "python/ai-chatbot",
+  "jobs": [{"id": 13, "name": "Python", "category": {"name": "Websites, IT & Software"}},
+           {"id": 2, "name": "Machine Learning (ML)", "category": {"name": "Websites, IT & Software"}}]}
+]}}

@@ -1,0 +1,22 @@
+# Un mot-clé par ligne. Les offres trouvées par plusieurs recherches ne sont gardées qu'une fois.
+# Métiers couverts par le scraper Fiverr (matching possible tout de suite)
+wordpress
+shopify
+logo design
+branding
+motion graphics
+video editing
+seo
+social media marketing
+content writing
+translation
+# Autres domaines (collectés pour plus tard : conseil, IA, photo, tech…)
+machine learning
+ai chatbot
+data analysis
+mobile app
+python
+photography
+photo editing
+business plan
+consulting
