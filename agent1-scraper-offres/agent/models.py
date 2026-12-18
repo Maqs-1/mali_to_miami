@@ -1,4 +1,4 @@
-"""Une offre de mission, au format attendu par le dashboard de matching (matching/README.md)."""
+"""Une offre de mission, au format attendu par le dashboard de matching (agent3-dashboard-matching/README.md)."""
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass, field
@@ -15,7 +15,7 @@ COLONNES = COLONNES_MATCHING + COLONNES_EN_PLUS
 class Offre:
     id: str                         # ex. FL-40123456
     titre: str
-    plateforme: str                 # fixe les frais de vente dans matching/config.py
+    plateforme: str                 # fixe les frais de vente dans agent3-dashboard-matching/matching/config.py
     url: str = ""
     description: str = ""
     domaine: str = ""               # un des 10 métiers du matching, sinon vide

@@ -4,7 +4,7 @@
   python cli.py collect "logo design" -n 30     une seule recherche
   python cli.py sources                         plateformes disponibles
 
-Le CSV produit se charge tel quel dans le dashboard de matching (matching/app.py).
+Le CSV produit se charge tel quel dans le dashboard de matching (agent3-dashboard-matching/app.py).
 """
 from __future__ import annotations
 
@@ -31,9 +31,10 @@ def read_searches(path: str) -> list[str]:
 
 def write_csv(path: str, offres) -> None:
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    # « ; » + BOM : s'ouvre directement dans Excel en français ; le matching lit les deux.
+    # Séparateur « , » : le matching devine le séparateur en comptant « ; » et « , » sur le début
+    # du fichier, et les descriptions contiennent beaucoup de virgules. BOM pour Excel.
     with open(path, "w", encoding="utf-8-sig", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=COLONNES, delimiter=";")
+        w = csv.DictWriter(fh, fieldnames=COLONNES, delimiter=",")
         w.writeheader()
         for o in offres:
             w.writerow(o.ligne())

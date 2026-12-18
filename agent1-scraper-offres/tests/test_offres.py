@@ -68,6 +68,8 @@ def test_metier_priorite():
     assert metier(["Logo Design", "Graphic Design"]) == "Graphiste (logo)"
     assert metier(["WordPress", "PHP"]) == "Développeur WordPress"
     assert metier(["Python"]) == ""
+    assert metier(["Graphic Design", "Banner Design", "Logo Design", "Branding"],
+                  "Modern Logo and Banner Design") == "Graphiste (logo)"
 
 
 def test_api_refuse():
@@ -82,7 +84,7 @@ def test_csv_au_format_matching(tmp_path):
     out = tmp_path / "offres.csv"
     cli.write_csv(str(out), source().search("x", 10))
     with open(out, encoding="utf-8-sig", newline="") as fh:
-        rows = list(csv.DictReader(fh, delimiter=";"))
+        rows = list(csv.DictReader(fh, delimiter=","))
     assert len(rows) == 3
     assert list(rows[0])[:len(COLONNES_MATCHING)] == COLONNES_MATCHING
     assert rows[0]["plateforme"] == "freelancer"
