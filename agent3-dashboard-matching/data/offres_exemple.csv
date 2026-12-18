@@ -1,0 +1,16 @@
+id;titre;description;domaine;budget_min;budget_max;devise;type_prix;heures_estimees;plateforme;date;url
+T001;Logo minimaliste pour une marque de café;Logo vectoriel en niveaux de gris, droits de revente inclus;;50;80;USD;forfait;;freelancer;2026-12-18;
+T002;Site vitrine WordPress pour un cabinet d'avocats;5 pages, formulaire de contact, thème responsive;;250;750;USD;forfait;;freelancer;2026-12-18;
+T003;Boutique Shopify pour des bijoux faits main;Installation du thème, 30 fiches produits, paiement;;300;600;USD;forfait;;freelancer;2026-12-18;
+T004;Montage vidéo YouTube hebdomadaire;Vidéos de 10 minutes, sous-titres, miniatures;;30;60;USD;forfait;;freelancer;2026-12-18;
+T005;Animation 2D pour présenter une application;Vidéo explainer de 60 secondes, voix off fournie;;150;300;USD;forfait;;freelancer;2026-12-18;
+T006;Audit SEO et optimisation d'un site e-commerce;Audit technique, mots-clés et backlinks;Référencement SEO;100;250;USD;forfait;;freelancer;2026-12-18;
+T007;Gestion Instagram et Facebook pendant un mois;12 publications, réponses aux commentaires;;150;300;USD;forfait;;freelancer;2026-12-18;
+T008;Rédaction de 10 articles de blog;Articles de 1000 mots sur la nutrition, optimisés SEO;Rédacteur;80;200;USD;forfait;;freelancer;2026-12-18;
+T009;Traduction français vers anglais d'un site;Environ 5000 mots, site d'une agence de voyage;;60;120;USD;forfait;;freelancer;2026-12-18;
+T010;Identité visuelle complète pour une start-up;Logo, charte graphique, cartes de visite;;200;400;USD;forfait;;freelancer;2026-12-18;
+T011;Reels TikTok pour une salle de sport;8 vidéos courtes par mois, montage dynamique;;15;25;USD;heure;10;freelancer;2026-12-18;
+T012;Correction de bugs sur un site WordPress;Plugin WooCommerce en erreur, mise à jour PHP;;20;30;USD;heure;;freelancer;2026-12-18;
+T013;Logo pour une association sportive;Petit budget, deux propositions;;10;20;USD;forfait;;freelancer;2026-12-18;
+T014;Traduction juridique allemand vers français;Contrat de 3000 mots;;80;150;EUR;forfait;;freelancer;2026-12-18;
+T015;Saisie de données dans un tableur;Copier 500 fiches depuis des PDF;;30;50;USD;forfait;;freelancer;2026-12-18;
