@@ -1,7 +1,7 @@
 """Range une offre dans l'un des 10 métiers du matching, à partir des compétences
 déclarées par la plateforme (plus fiables que le texte libre).
 
-Les noms de métiers doivent rester identiques à matching/matching/domaines.py.
+Les noms de métiers doivent rester identiques à agent3-dashboard-matching/matching/domaines.py.
 Si aucune compétence ne correspond, le domaine reste vide : le matching le
 devinera par mots-clés, ou l'offre restera « Non classé » (utile plus tard,
 quand d'autres sources de freelances couvriront le conseil, l'IA, etc.).

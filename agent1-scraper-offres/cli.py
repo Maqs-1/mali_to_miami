@@ -4,7 +4,7 @@
   python cli.py collect "logo design" -n 30     une seule recherche
   python cli.py sources                         plateformes disponibles
 
-Le CSV produit se charge tel quel dans le dashboard de matching (matching/app.py).
+Le CSV produit se charge tel quel dans le dashboard de matching (agent3-dashboard-matching/app.py).
 """
 from __future__ import annotations
 
