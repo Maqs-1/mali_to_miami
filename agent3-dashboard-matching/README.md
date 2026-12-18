@@ -1,6 +1,6 @@
 # Matching offres ↔ freelances
 
-Dashboard qui réunit les **offres de missions** (agent 1, à venir) et les **freelances** (agent 2, `scrapers/fiverr/`) et propose pour chaque offre les 3 freelances qui donnent le meilleur équilibre entre marge et qualité.
+Dashboard qui réunit les **offres de missions** (agent 1, à venir) et les **freelances** (agent 2, `agent2-scraper-fiverr/`) et propose pour chaque offre les 3 freelances qui donnent le meilleur équilibre entre marge et qualité.
 
 ## Lancer
 
@@ -10,7 +10,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Dans la barre de gauche, chargez l'export des freelances (`python cli.py export` dans `scrapers/fiverr/`) ou placez-le dans `data/freelances.csv`. Sans agent 1, le dashboard utilise `data/offres_exemple.csv` : 15 offres **fictives** pour tester.
+Dans la barre de gauche, chargez l'export des freelances (`python cli.py export` dans `agent2-scraper-fiverr/`) ou placez-le dans `data/freelances.csv`. Sans agent 1, le dashboard utilise `data/offres_exemple.csv` : 15 offres **fictives** pour tester.
 
 Tests : `python -m pytest -q`
 
