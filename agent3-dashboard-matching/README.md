@@ -2,10 +2,18 @@
 
 Dashboard qui réunit les **offres de missions** (agent 1, à venir) et les **freelances** (agent 2, `agent2-scraper-fiverr/`) et propose pour chaque offre les 3 freelances qui donnent le meilleur équilibre entre marge et qualité.
 
-## Lancer
+## Voir le dashboard sans rien installer
+
+**[Ouvrir le dashboard en ligne](https://maqs-1.github.io/mali_to_miami/agent3-dashboard-matching/dashboard.html)**
+
+`dashboard.html` est une page autonome : elle s'ouvre dans n'importe quel navigateur (double-clic) et contient tout le calcul. Les réglages (métier, recherche, marge cible, poids de la marge) recalculent les matches dans la page.
+
+C'est une **photo des données du 18/12/2026** : 271 offres Freelancer.com et 936 freelances Fiverr, avec leurs noms, pseudos et liens publics. Exception à la règle « pas de données collectées sur GitHub », validée par Max pour que le groupe puisse voir le résultat. Pour la mettre à jour, il faut régénérer le fichier avec de nouveaux exports.
+
+## Lancer la version Streamlit
 
 ```bash
-cd matching
+cd agent3-dashboard-matching
 pip install -r requirements.txt
 streamlit run app.py
 ```
