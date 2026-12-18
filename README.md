@@ -20,7 +20,7 @@ qui explique comment l'installer et le lancer.
 |---|---|---|---|
 | 1 | [`agent1-scraper-offres/`](agent1-scraper-offres/) | Collecte des offres de missions sur Freelancer.com | `data/offres.csv` |
 | 2 | [`agent2-scraper-fiverr/`](agent2-scraper-fiverr/) | Collecte les freelances sur Fiverr et leur donne une note sur 100 | `data/freelances.csv` |
-| 3 | [`agent3-dashboard-matching/`](agent3-dashboard-matching/) | Associe chaque offre aux 3 meilleurs freelances | Dashboard Streamlit |
+| 3 | [`agent3-dashboard-matching/`](agent3-dashboard-matching/) | Associe chaque offre aux 3 meilleurs freelances | Dashboard Streamlit et [page en ligne](https://maqs-1.github.io/mali_to_miami/agent3-dashboard-matching/dashboard.html) |
 
 ## Démarrer
 
