@@ -7,6 +7,7 @@ Projet de groupe du cours de webscraping. Chaque membre développe sa partie dan
 | Dossier | Contenu |
 |---|---|
 | `scrapers/fiverr/` | Scraper Fiverr et scoring des freelances (Max) |
+| `matching/` | Dashboard de matching offres ↔ freelances (Max) |
 
 ## Travailler à plusieurs
 

@@ -1,0 +1,4 @@
+data/*
+!data/offres_exemple.csv
+__pycache__/
+.pytest_cache/
